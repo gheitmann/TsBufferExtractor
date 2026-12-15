@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PackageClass><Version>2.0</Version><Dependencies><Items><DependencyItem><Type>MediaPortal</Type><Id /><MinVersion><Major>1</Major><Minor>4</Minor><Build>0</Build><Revision>0</Revision></MinVersion><MaxVersion><Major>1</Major><Minor>999</Minor><Build>999</Build><Revision>999</Revision></MaxVersion><WarnOnly>true</WarnOnly><Message>TsBufferExtractor 0.6.2.999 targets MediaPortal 1.39 TV Server. Other releases are unverified.</Message><Name>MediaPortal</Name><Condition>None</Condition></DependencyItem></Items></Dependencies><Sections>
+    <Items>
+      <SectionItem Guid="d97ebd9c-3549-4c06-a060-90c6b0632c6d" Name="Welcome Screen" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>Welcome to the Setup Wizard for [Name]</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Description">
+              <Value>This will install [Name] v[Version] on your computer.
+It is recommended that you close all other applications before continuing.
+
+Click Next to continue or Cancel to exit Setup.
+              </Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Welcome Screen</PanelName>
+        <WizardButtonsEnum>NextCancel</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="333cee58-2959-4ca5-963b-03fa0855b872" Name="Install Section" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header Title">
+              <Value>Status</Value>
+              <ValueType>String</ValueType>
+              <Description>Header title</Description>
+            </SectionParam>
+            <SectionParam Name="Header description">
+              <Value>Please wait while TsBufferExtractor is being installed</Value>
+              <ValueType>String</ValueType>
+              <Description>Description of section, shown in under section title</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items>
+            <ActionItem Name="InstallFiles" ActionType="InstallFiles" ConditionGroup="" Condition="None">
+              <Params>
+                <Items />
+              </Params>
+              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
+            </ActionItem>
+            </Items>
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Install Section</PanelName>
+        <WizardButtonsEnum>Next</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="82526a60-4ec1-49d2-a9e3-5c20bb23f470" Name="Setup Complete" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>The Setup Wizard has successfully installed [Name].</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Show radio buttons">
+              <Value>NO</Value>
+              <ValueType>Bool</ValueType>
+              <Description>Use radiobutton in place of combobox</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Setup Complete</PanelName>
+        <WizardButtonsEnum>Finish</WizardButtonsEnum>
+      </SectionItem>
+    </Items>
+  </Sections><GeneralInfo><Name>TsBufferExtractor 0.6.2 (MP 1.39 TV Server)</Name><Id>8a4c1c2e-6d1b-4a7e-b93f-0e5c9a1d2b77</Id><Author>regeszter; 1.39 port by gheitmann</Author><HomePage>https://github.com/gheitmann/TsBufferExtractor</HomePage><ForumPage>https://forum.team-mediaportal.com/threads/tsbufferextractor-plugin-for-tvserver.125776/</ForumPage><UpdateUrl /><Version><Major>0</Major><Minor>6</Minor><Build>2</Build><Revision>999</Revision></Version><ExtensionDescription>TsBufferExtractor is a TV Server plugin: it copies the timeshift .ts file when a recording starts (schedule/recording events), merges the copied chunks and exposes a remoting server (HTTP channel, port 9998) with an interface for external tools. Configuration section in TV Server Configuration. Unofficial MediaPortal 1.39 port.</ExtensionDescription><VersionDescription>0.6.2.999: MediaPortal 1.39 port of TsBufferExtractor 0.6.2.0 (regeszter/TsBufferExtractor). HintPaths of both projects re-pointed to the 1.39 TV Server assemblies, .NET 4.0 -&gt; 4.7.2, CompatibleVersion("1.39.0.0", "1.15.100.0"), AnyCPU. Verified: both DLLs build with 0 errors and the plugin instantiates against the 1.39 TV Server libraries (TvServerProbe: Name TsBufferExtractor, Version 0.6.2.0, Author regeszter). No TV Server runtime test.</VersionDescription><DevelopmentStatus>Stable</DevelopmentStatus><OnlineLocation /><ReleaseDate>2026-12-15T00:00:00</ReleaseDate><Tags>tvserver,timeshift,buffer,remoting</Tags><Location /><PlatformCompatibility>AnyCPU</PlatformCompatibility><Params><Items><SectionParam Name="Icon"><Value /><ValueType>File</ValueType></SectionParam><SectionParam Name="Online Icon"><Value /><ValueType>String</ValueType></SectionParam><SectionParam Name="Configuration file"><Value /><ValueType>Template</ValueType></SectionParam><SectionParam Name="Online Screenshots"><Value /><ValueType>String</ValueType></SectionParam><SectionParam Name="Force to uninstall on update"><Value>no</Value><ValueType>Bool</ValueType></SectionParam></Items></Params></GeneralInfo><Groups><Items><GroupItem Name="TVServer"><ParentGroup /><DisplayName>TVServer</DisplayName><DefaulChecked>true</DefaulChecked><Description>TV Server plugin files (%TvServerPlugins%)</Description><Files><Items><FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>..\build\x64\TsBufferExtractor.dll</LocalFileName><ZipFileName>Installer{CopyFile}\{fefa318e-2bfc-5a59-a181-70abd621869b}-TsBufferExtractor.dll</ZipFileName><DestinationFilename>%TvServerPlugins%\TsBufferExtractor.dll</DestinationFilename></FileItem><FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>..\build\x64\TsBufferExtractor.Interface.dll</LocalFileName><ZipFileName>Installer{CopyFile}\{3bbdc95d-3abe-5ada-b0bf-28b51d08c932}-TsBufferExtractor.Interface.dll</ZipFileName><DestinationFilename>%TvServerPlugins%\TsBufferExtractor.Interface.dll</DestinationFilename></FileItem></Items></Files></GroupItem></Items></Groups></PackageClass>

@@ -32,5 +32,5 @@ using MediaPortal.Common.Utils;
 // [assembly: AssemblyVersion("1.0.*")]
 [assembly: AssemblyVersion("0.6.2.0")]
 [assembly: AssemblyFileVersion("0.6.2.0")]
-[assembly: CompatibleVersion("1.15.100.0")]
+[assembly: CompatibleVersion("1.39.0.0", "1.15.100.0")]
 [assembly: UsesSubsystem("TVE")]
