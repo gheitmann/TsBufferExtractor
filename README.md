@@ -1,5 +1,13 @@
 # TsBufferExtractor for MediaPortal 1.39 (TV Server)
 
+## Original project
+
+- Original repository: https://github.com/regeszter/TsBufferExtractor
+- Original author(s): regeszter
+- Licence: No licence file in the repository; all rights remain with the author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 TsBufferExtractor is a **TV Server plugin**. It listens to the TV Server events
 and copies the timeshift `.ts` file when a recording/schedule event fires
 (`CopyTimeShiftFile`), merges the resulting chunks, and it registers a remoting
